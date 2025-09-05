@@ -24,6 +24,7 @@ buildscript {
             url "https://packages.rnd.mendix.com/jcenter"
         }
     }
+
     dependencies {
         classpath "com.android.tools.build:gradle:8.8.2"
         classpath "com.facebook.react:react-native-gradle-plugin"
